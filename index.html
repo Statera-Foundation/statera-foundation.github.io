@@ -47,6 +47,323 @@
 <article class="card"><p class="eyebrow">12</p><h3><span class="i18n" lang="en">Technology Roadmap</span><span class="i18n" lang="ko">기술 발전 로드맵</span></h3><p><span class="i18n" lang="en">The proposed development direction progresses from reliable perception and autonomous execution toward predictive and adaptive intelligence, projected intelligence and coordinated multi-robot systems. On-premises and cloud learning may support reuse and improvement across deployments. Progress depends on demonstrated technical readiness, safety, customer demand and economic feasibility, rather than fixed promises of delivery.</span><span class="i18n" lang="ko">신뢰할 수 있는 인지 및 자율 실행에서 예측·적응 지능, 투영 지능 및 다중 로봇 협업으로 발전하는 방향을 제안합니다. On-Premises 및 Cloud 학습은 여러 배포 환경에서 기술 재사용과 개선을 지원할 수 있습니다. 발전 여부는 기술 준비도, 안전, 고객 수요 및 경제성 검증에 따라 결정하며 확정된 납품 일정을 의미하지 않습니다.</span></p></article>
 <article class="card"><p class="eyebrow">13</p><h3><span class="i18n" lang="en">Global Engineering Guild</span><span class="i18n" lang="ko">글로벌 엔지니어링 Guild</span></h3><p><span class="i18n" lang="en">WG04 Guild aims to connect experienced professionals across AI, robotics, mechanical and electrical engineering, embedded systems, control, manufacturing and integration. Its purpose is to develop practical engineering methods, evaluate components and explore industrial collaboration. STATERA and PAI-SG share one Guild and one founding-member program.</span><span class="i18n" lang="ko">WG04 Guild는 AI, 로봇, 기계, 전기전자, 임베디드, 제어, 제조 및 시스템 통합 분야의 실무 전문가들을 연결하고자 합니다. 실무 공학 방법론 개발, 부품 평가 및 산업 협력 발굴을 목표로 합니다. STATERA와 PAI-SG는 하나의 Guild와 하나의 창립 멤버 프로그램을 공유합니다.</span></p></article></div><p><a class="btn" href="#architecture"><span class="i18n" lang="en">Explore the architecture</span><span class="i18n" lang="ko">기술 아키텍처 살펴보기</span></a> <a class="btn" href="https://statera-guild.github.io/"><span class="i18n" lang="en">Explore the Guild</span><span class="i18n" lang="ko">Guild 살펴보기</span></a></p></div></section>
 <!-- STEP05-FOUNDATION-INTRO-END -->
+
+<!-- INDUSTRY-V06-BEGIN -->
+<div id="industrial-applications">
+<section class="block" id="app-p01">
+<h2>산업 적용: 작업에서 시작하기 | Industrial Applications: Start with the Task</h2>
+<p>STATERA와 PAI-SG는 같은 Physical AI 공학 생태계의 두 이름입니다. 반복 작업의 부담을 줄이거나, 접근하기 어려웠던 구역의 기록을 늘리거나, 현장마다 반복되는 통합 작업을 줄일 수 있을까요? PAI-SG는 이 질문을 요구사항, 기술 대안, 구현 자료와 시험 기준으로 연결하는 접근을 제안합니다. 기존 장비나 작업 방식의 개선으로 충분하다면 그것도 좋은 결과입니다.</p>
+<p>STATERA and PAI-SG are two names for the same Physical AI engineering ecosystem. Could you reduce repetitive work, improve records in hard-to-reach areas, or avoid repeating integration work at every site? PAI-SG proposes connecting these questions to requirements, engineering alternatives, implementation material and test criteria. Improving current equipment or workflows can be the right outcome.</p>
+<h3>산업 요구에서 가치까지 | From industrial need to value</h3>
+<p><strong>수요·운영 환경 → 기능·지능 → 연산 → 대안 → 검증 → 고객·공공·사업 가치 → 요구 재검토.</strong> 작업과 수용 기준을 정의한 뒤 감지·판단·제어 등 필요한 기능과 배치 위치를 검토합니다. EAL·OPL·Platform Axis는 기존 기술 참조 관점입니다. 연산 위치, 지연, 전력, 통신 단절 시 동작을 별도로 비교합니다. ECL은 평가에 사용하지 않는 개념 후보입니다. 관련 설계·부품·코드와 필요한 경우에만 모델을 찾고, 동일 임무에서 현행 방식부터 새 대안까지 시험 조건을 맞춥니다. 비용·작업 품질·서비스 결과가 목표와 다르면 기능 요구나 시험 조건을 다시 검토합니다. 이 흐름은 공식 레벨·모델 매핑이 아니며, 지능과 연산을 늘린다고 성숙도·안전·경제성이 높아지는 것은 아닙니다. 반복적 시스템 설계의 방법론 참고: NASA <a href="https://www.nasa.gov/reference/4-0-system-design-processes/" title="The system design processes are interdependent, highly iterative and recursive processes">1</a>.</p>
+<p><strong>Need and operating environment → functions and intelligence → compute → alternatives → verification → customer, public and business value → revisit requirements.</strong> Define tasks and acceptance criteria, then examine which sensing, decision and control functions are needed and where they belong. EAL, OPL and the Platform Axis are existing technical perspectives. Compare compute placement, latency, power and behavior during connectivity loss separately. ECL is a candidate concept, not used here for assessment. Find relevant designs, components, code and models only where needed, then compare current practice and new options under like-for-like conditions. Revisit the requirements or tests if cost, work quality or service outcomes miss the goal. This is not an official level or model mapping; adding intelligence or compute does not establish readiness, safety or economic value.</p>
+<h3>관점별로 시작하기 | Choose your perspective</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">독자 / Audience</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">먼저 볼 가치 / Value to explore</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">다음 행동 / Next step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">기업 / Business</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">작업 범위 확대, 재작업 감소, 운영 부담 완화 가능성 / Potential for broader coverage, less rework and lower operating burden</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">아래 기업 질문 → APP-P04 작업 기준선 → APP-P05 대안 → APP-P02 비용 / Business questions below → task baseline → alternatives → economics</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">정부·공공기관 / Government and public agencies</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">서비스 공백 해소, 이용자 접근성, 연속성과 인수·감사 가능성 / Service coverage, user accessibility, continuity, acceptance and auditability</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">아래 공공 질문 → APP-P05 공급자 중립 비교 → APP-P08 시험 기준 → APP-P03 근거 / Public questions below → vendor-neutral comparison → test criteria → evidence</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">투자자·사업 심사자 / Investors and business reviewers</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">여러 현장에 반복 적용할 수 있는지, 기술·수요·공급 역량 중 무엇이 입증됐는지 / Whether a solution transfers across sites and what is established about technology, demand and delivery</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">APP-P02의 투자자 질문 5개 → APP-P03 근거 → APP-P07 가설 / Five investor questions in APP-P02 → evidence → hypotheses</td>
+</tr>
+</tbody>
+</table></div>
+<h3>기업 전략 질문 | Business strategy questions</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">ID</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">한국어 / English</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">다음 공학 단계 · 판단 근거 / Engineering step · evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-B01</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">인력·비용·품질 요구가 달라지면 현행 운영의 어떤 부분이 지속되기 어려워집니까? / Which parts of current operations would become difficult to sustain if staffing, costs or quality requirements changed?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">현행·공정 재배치·규칙 기반 자동화를 비교합니다. 같은 기간의 처리량·재작업·개입을 확인하세요. / Compare current practice, workflow rearrangement and rule-based automation using throughput, rework and intervention over the same period. → APP-P04·APP-P05</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-B02</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">비용·위험·기술 제약으로 수행하지 못하는 작업은 무엇입니까? / Which tasks remain unaddressed because of cost, risk or technical constraints?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">원격 관측과 고정 센서를 비교하고 미수행 범위·관측 공백·접근 조건을 기록하세요. / Compare remote observation and fixed sensors; record unaddressed tasks, observation gaps and access constraints. → APP-P05</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-B03</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">반복 업무가 줄어든다면 어느 업무에 자원을 재배치할 수 있으며, 그 효과를 어떻게 확인하겠습니까? / If repetitive work were reduced, where could resources be redeployed, and how would you test the benefit?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">작업 분담과 예외 처리를 다시 설계하고, 실제로 재배치 가능한 시간과 새 지원 부담을 확인하세요. / Redesign assignments and exception handling; check usable time and any new support burden. → APP-P04·APP-P02</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-B04</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">기존 방식으로 충분합니까? 개선에 추가 기능이 필요합니까? 필요하다면 무엇입니까? / Is the current method sufficient? Is any additional capability needed to improve outcomes? If so, what is needed?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">기존 방식 또는 규칙·센서만 쓰는 방식과 추가 감지·예측·판단·행동 기능을 비교하세요. 환경별 정확도·지연·실패 복구를 확인합니다. / Compare current or rule-and-sensor methods with added sensing, prediction, decision or action. Check accuracy, latency and recovery by environment. → APP-P05·APP-P08</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-B05</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">한 현장의 개선을 다른 현장으로 확대할 가치가 있습니까? 언제 현행 유지가 더 낫습니까? / Would extending an improvement across sites create value? When would keeping current practice be preferable?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공통 인터페이스와 현장 설정을 나눠 신규 현장의 예외, 통합 및 재검증 비용을 확인하세요. / Separate common interfaces from site settings; check exceptions, integration and revalidation costs at new sites. → APP-P02·APP-P07</td>
+</tr>
+</tbody>
+</table></div>
+<h3>공공기관 전략 질문 | Public-agency strategy questions</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">ID</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">한국어 / English</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">다음 공학 단계 · 판단 근거 / Engineering step · evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-G01</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">현재 인력과 예산으로 필요한 수준을 유지하기 어려운 공공 서비스는 무엇입니까? / Which public services are difficult to maintain at the required level with current staffing and budgets?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">서비스 공백을 계량하고 절차 개선과 기술 지원을 비교하세요. 범위·대기시간·접근성이 기준입니다. / Quantify the service gap and compare process changes with technical support using coverage, wait time and accessibility. → APP-P05·APP-P08</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-G02</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">위험이나 접근 제약 때문에 관측·유지관리에 공백이 생기는 곳은 어디입니까? / Where do hazards or access constraints create gaps in observation or maintenance?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">기존 점검 경로·고정 센서·이동 관측의 동일 지점 누락과 업무 간섭을 비교하고 승인되지 않은 위험 구역은 제외하세요. / Compare omissions at the same points and disruption for current routes, fixed sensors and mobile observation; exclude unauthorized hazardous areas. → APP-P05·APP-P08</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-G03</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">현행 방식과 비교해 서비스 품질·접근성·안전·연속성이 개선되었다고 판단하려면 어떤 증거가 필요합니까? / What evidence would demonstrate better service quality, accessibility, safety or continuity than current practice?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">측정 방법과 필수 수용·중단 기준을 먼저 정하고, 현행 대비 성과와 필수 요건 충족을 따로 확인하세요. / Define measurement, mandatory acceptance and stop criteria upfront; check improvement and mandatory conditions separately. → APP-P08·APP-P03</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-G04</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">여러 시설이나 기관에서 공통으로 쓸 요구사항·인터페이스·검증 자료는 무엇입니까? / Which requirements, interfaces or validation evidence could be reused across facilities or agencies?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공급자 중립 데이터 형식과 시험 절차를 정해 다른 시설·도구에서 기록 재현과 상호운용을 확인하세요. / Specify vendor-neutral formats and tests; check record reproducibility and interoperability across sites and tools. → APP-P08·APP-P07</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-G05</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공급자 변경·장애·기술 노후화에도 서비스를 유지하려면 어떤 조건이 필요합니까? / What conditions would sustain service through supplier changes, failures or technological obsolescence?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">수동 전환·데이터 반출·장비 교체의 복구 시간, 이관 누락과 대체 공급 가능성을 확인하세요. / Check recovery time, transfer omissions and alternative supply for manual fallback, data export and replacement. → APP-P08·APP-P03</td>
+</tr>
+</tbody>
+</table></div>
+<h3>적용 분야 | Application areas</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">분야 / Area</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">작업과 근거 상태 / Task and evidence status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">골프장 관리 / Golf-course management</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">제한된 러프 구역 예초 · 설명 사례 / Bounded rough mowing · worked example → APP-P06</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">빌딩 시공 / Building construction</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공정 사진과 위치 기록 · 비교 가설 / Progress images and location records · comparison hypothesis → APP-P07</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">물류센터 시공 / Logistics facility construction</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">시공 중 지정 자재 운반, 완공 후 운영 제외 · 검토 후보 / Designated material movement during construction, not warehouse operations · candidate</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">교량 / Bridges</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">관측 자료 수집, 전문·법정 판정 제외 · 검토 후보 / Observation records, excluding professional or statutory judgments · candidate</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">도로 / Roads</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">포장 결함 위치·영상 기록 · 검토 후보 / Locations and imagery of pavement defects · candidate</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">터널 / Tunnels</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">지정 구간 영상·계측자료 수집 · 검토 후보 / Imagery or measurements on defined segments · candidate</td>
+</tr>
+</tbody>
+</table></div>
+<h3>여섯 Working Group에서 찾을 자료 | What to look for across six Working Groups</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">WG</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">역할과 탐색 자료 / Role and resources to look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG01 Foundation</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">철학·거버넌스·판단 원칙 / Philosophy, governance and decision principles</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG02 Library</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">선택 근거가 되는 공학 이론·방법·출판물 / Engineering theory, methods and publications</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG03 Workshop</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">구현·실행 절차·시험 범위와 근거 / Implementation, execution procedures and test evidence</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG04 Guild</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">설계 방법·부품 선택·공개 기술 협업 / Design methods, component selection and public technical collaboration</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG05 Research</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">미해결 연구 질문·실험·반증 / Open questions, experiments and falsification</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">WG06 Standards</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">지표·인터페이스·수용과 검증 기준 / Metrics, interfaces, acceptance and verification criteria</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="block" id="app-p02">
+<h2>산업 가치와 경제성 | Industrial Value and Economics</h2>
+<p>현행 방식과 대안을 <strong>같은 작업량·품질·기간</strong>으로 비교합니다. 총소유비용(TCO)에는 도입·통합·교육·감독·정비·중단·교체·철수를 포함합니다. 순현재가치(NPV)를 쓸 경우 같은 기간·통화·할인율에 따른 증분 현금흐름을 제시하고 작업량·가동률·개입 시간에 따른 민감도를 확인합니다. 절약한 같은 시간을 인건비 절감과 처리량 증가로 이중 계산하지 않습니다. 공급자 단위경제성은 단위 매출·변동비·지원 부담이며 고객 절감액과 다릅니다. 공공기관의 서비스 연속성·인수·대체 공급·감사와 이용자의 품질·접근성·안전·불편은 금액으로 환산하지 않더라도 따로 평가합니다.</p>
+<p>Compare alternatives with current practice for the <strong>same workload, quality and time horizon</strong>. Total cost of ownership (TCO) includes acquisition, integration, training, supervision, maintenance, downtime, replacement and exit. If using net present value (NPV), disclose incremental cash flows over a common period, currency and discount rate and test sensitivity to workload, availability and intervention time. Do not count the same saved hours as both labor savings and throughput gains. Supplier unit economics concern per-unit revenue, variable costs and support burden, not customer savings. Separately assess continuity, acceptance, alternative supply and auditability for public agencies, and quality, access, safety and inconvenience for users, whether or not monetized.</p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">가치 가설 / Value hypothesis</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">확인 조건 / What to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">모델 재사용으로 개발·통합 반복 감소 / Less repeated development and integration through model reuse</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">이용권·라이선스, 새 환경의 성능, 재학습·재검증 비용 / Rights and licenses, performance in the new environment, retraining and revalidation costs</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">연산 최적화로 전력·장비·지연 부담 완화 / Lower power, hardware or latency burden through compute optimization</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">동일 품질·피크 부하에서 지연·에너지·장애 복구 / Latency, energy and recovery under equivalent quality and peak load</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">추가 지능으로 처리 가능 범위 확대 / Broader coverage through added intelligence</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">추가 성과와 감독·통신·운영 부담을 대조 / Compare added outcomes with supervision, connectivity and operating burden</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공통 플랫폼으로 인터페이스·시험 자산 재사용 / Interface and test reuse through shared platforms</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">이식·유지보수·대체 공급·전환 비용 / Porting, maintenance, alternative supply and switching costs</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">협업으로 중복 검토 감소 / Less duplicated review through collaboration</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">조정 시간, 독립 검토, IP와 책임 분담 / Coordination time, independent review, IP and accountability</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">지속 학습으로 성능 저하에 대응 / Adaptation to degradation through continuous learning</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">데이터 이용권, 리비전별 회귀시험, 변경 승인과 복구 / Data rights, revision-specific regression tests, change approval and rollback</td>
+</tr>
+</tbody>
+</table></div>
+<h3>투자자 전략 질문 | Investor strategy questions</h3>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">ID</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">한국어 / English</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">다음 공학 단계 · 판단 근거 / Engineering step · evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-I01</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">어떤 미충족 수요가 반복 구매로 이어질 수 있으며, 어떤 관측이 그 가설을 반박합니까? / Which unmet needs could lead to repeat purchases, and what observations would count against that hypothesis?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">같은 설계의 재적용 가능성을 검토하고 독립된 현장의 반복 문제와 실제 구매 근거를 각각 확인하세요. / Examine design transfer and separately check recurring needs across independent sites and purchasing evidence. → APP-P03</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-I02</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">추가 지능·연산이 운영 결과를 개선하는 조건은 무엇이며, 지불 의사는 무엇으로 별도 확인합니까? / When would additional intelligence or compute improve operations, and what separate evidence would establish willingness to pay?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">기준선 대비 기능 추가 전후 성능과 증분 비용을 비교하세요. 지불 의사는 기술 시험과 별개입니다. / Compare performance and incremental costs with and without the capability. Willingness to pay is separate from technical testing. → APP-P08</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-I03</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">모델·데이터·플랫폼·시험 자산을 재사용하면 신규 현장의 비용이 줄어듭니까? 필요한 권리와 재검증 비용은 무엇입니까? / Could reusing models, data, platforms or test assets reduce costs at new sites? What rights and revalidation costs would be involved?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">재사용 모듈과 현장 변경을 나눠 권리·이관·통합·환경별 재시험 비용을 대조하세요. / Separate reusable modules from site changes; check rights, migration, integration and environment-specific retesting costs. → APP-P03·APP-P07</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-I04</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">장비 판매·통합·유지보수·소프트웨어 중 어떤 사업 모델이 고객 가치와 맞을 수 있으며, 어떤 증거가 필요합니까? / Which model—equipment sales, integration, maintenance or software—could align with customer value, and what evidence would be needed?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">모델별 제공 범위·필요 역량을 비교하고 고객 가치, 인수 기준, 지원 원가를 확인하세요. 현재 제공 서비스 목록이 아닙니다. / Compare delivery scope and required capabilities, then check customer value, acceptance criteria and support costs. This is not a list of current offerings. → APP-P03</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">EQ-I05</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">경쟁 대안, 공급망, 자본, 현장 검증, 고객 확보 가운데 무엇이 확장을 가장 제한하며, 어떻게 확인합니까? / Which constraint—competitive alternatives, supply, capital, field validation or customer acquisition—would most limit scaling, and how could it be tested?</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">공급·통합·검증 의존성을 그리고 대체 부품·방법의 시험 범위를 확인하세요. 자본과 고객 확보는 별도 가설입니다. / Map supply, integration and validation dependencies and check substitute coverage. Keep financing and customer acquisition as separate hypotheses. → APP-P03·APP-P07</td>
+</tr>
+</tbody>
+</table></div>
+<p>필수 안전·법규·현장 권한은 경제적 이점으로 상쇄되지 않습니다. 이 페이지는 비교 방법을 설명하며 PAI-SG의 절감률, 수익률, 지불 의사 또는 시장 우위를 제시하지 않습니다. / Economic benefits cannot override mandatory safety, legal or site-authorization conditions. This page offers comparison methods, not claims of PAI-SG savings, returns, willingness to pay or market leadership.</p>
+</section>
+<section class="block" id="app-p03">
+<h2>현황과 근거 FAQ | Status and Evidence FAQ</h2>
+<p>외부 문헌은 실험 방법과 비교 조건을 찾는 데 도움이 되지만, PAI-SG 자체 실행·현장 시험·고객 수요·구매나 경제성을 입증하지 않습니다. 이 페이지는 자체 실증 결과나 실측 절감률을 제시하지 않습니다. 열람·클릭, 확인된 문제, 지불 의사, 실제 조달·반복 구매는 별개의 신호입니다. / External literature helps identify methods and comparison conditions, but does not establish PAI-SG execution, field trials, demand, purchases or economics. This page reports no in-house field results or measured savings. Views and clicks, validated needs, willingness to pay, procurement and repeat purchases are distinct signals.</p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">ID</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">한국어 질문과 답변</th>
+  <th style="padding:0.6rem;text-align:left;vertical-align:top;border-bottom:1px solid #8886">English question and answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F01</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>어떤 문제를 다루며 누가 겪습니까?</strong> 현장 작업의 결과와 도입 판단을 다룹니다. APP-P01의 작업 사례는 대상과 조건을 설명하지만, 시장 규모나 고객군 수요를 입증하지 않습니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>What problem is addressed, and who experiences it?</strong> The focus is on field work and adoption decisions. APP-P01 identifies example tasks and conditions, not market size or verified demand.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F02</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>기존 장비·작업 개선과 무엇이 다릅니까?</strong> PAI-SG는 대안을 같은 작업·조건·품질 기준에 연결해 비교하는 흐름을 제안합니다. 성능이나 비용 차별성은 동등 비교 전 가설입니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>How does this differ from existing equipment or workflow changes?</strong> PAI-SG proposes comparing options against the same task, conditions and quality criteria. Performance or cost differentiation is a hypothesis until tested like for like.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F03</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>외부 연구와 PAI-SG 자체 검증을 어떻게 구분합니까?</strong> 출처, 대상 버전, 환경, 비교군을 따로 표시합니다. 공개 코드·문헌은 그 자체로 실행이나 현장 시험의 증거가 아닙니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>How do you distinguish outside research from PAI-SG validation?</strong> Identify source, revision, environment and comparator separately. Public code or literature alone is not evidence of execution or field testing.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F04</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>다른 현장에 재사용할 부분과 추가 비용은 무엇입니까?</strong> 공통 인터페이스·데이터·설계·시험을 후보로 두고 다른 환경의 전환, 통합 및 재검증 부담을 따로 확인합니다. 여기서 비용은 실측하지 않았습니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>What can transfer to another site, and what will it cost?</strong> Interfaces, data, designs and tests may be reusable. Assess transition, integration and revalidation burden in the new environment. No costs are measured here.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F05</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>공개 자료를 상업적으로 이용할 수 있습니까?</strong> 자산별 저작권·라이선스·출처를 확인해야 합니다. 공개 열람은 수정·재배포·상업적 이용 허가가 아닙니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>Can public materials be used commercially?</strong> Check copyright, license and attribution for each asset. Public access does not grant reuse, redistribution or commercial rights.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F06</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>공급·지원이 중단되면 어떻게 합니까?</strong> 대체품, 수동 복귀, 데이터 이전, 정비와 인수 책임을 비교합니다. 공급이나 지원 지속성을 보장하지 않습니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>What if supply or support stops?</strong> Compare substitutes, manual fallback, data portability and maintenance and acceptance responsibilities. Supply or support continuity is not guaranteed.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F07</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>고객 가치와 공급자의 사업성은 어떻게 판단합니까?</strong> 고객의 증분 비용·편익, 서비스·이용자 영향, 공급자의 단위경제성을 따로 비교합니다. 실측 ROI나 투자수익은 제시하지 않습니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>How are customer value and supplier viability assessed?</strong> Compare incremental customer costs and benefits, service and user impacts, and supplier unit economics separately. No measured ROI or investment return is presented.</td>
+</tr>
+<tr>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884">PQ-F08</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>언제 실증이나 사업 검토를 멈춥니까?</strong> 필수 안전·권한·운영 조건을 충족하지 못하면 진행하지 않습니다. 비교군 대비 이점이 없거나 부담만 다른 사람에게 옮기면 범위를 줄이거나 현행 방식을 유지합니다.</td>
+  <td style="padding:0.6rem;vertical-align:top;border-bottom:1px solid #8884"><strong>When should a trial or business review stop?</strong> Do not proceed if mandatory safety, authorization or operational conditions are unmet. If there is no benefit over the comparator, or burden merely shifts to others, narrow the scope or retain the current method.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>다음 / Next:</strong> APP-P02 경제성 / Economics · APP-P07 연구 가설 / Research hypotheses · APP-P08 증거 읽기 / Evidence interpretation.</p>
+</section>
+</div>
+<!-- INDUSTRY-V06-END -->
 <section class="block" id="about"><div class="wrap"><h2><span class="i18n" lang="en">About the ecosystem</span><span class="i18n" lang="ko">생태계 소개</span></h2><p><span class="i18n" lang="en">STATERA and PAI-SG are two names of one Physical AI engineering ecosystem. They share the same philosophy, purpose, technical assets and Working Group structure.</span><span class="i18n" lang="ko">STATERA와 PAI-SG는 하나의 Physical AI 공학 생태계를 가리키는 두 개의 이름입니다. 두 이름은 같은 철학, 목적, 기술 자산, Working Group 구조를 공유합니다.</span></p><p><span class="i18n" lang="en">The ecosystem aims to cover the engineering lifecycle of Physical AI: problem definition, theory, system design, hardware and software selection, implementation, verification, integration and standardization.</span><span class="i18n" lang="ko">이 생태계는 Physical AI의 공학 수명주기, 즉 문제 정의, 이론, 시스템 설계, 하드웨어·소프트웨어 선정, 구현, 검증, 통합, 표준화를 포괄하는 것을 목표로 합니다.</span></p><p><span class="i18n" lang="en">This is a long-term goal. The ecosystem is at an early stage, and the scope of public assets is growing step by step.</span><span class="i18n" lang="ko">이는 장기 목표입니다. 현재는 초기 단계이며 공개 자산의 범위를 단계적으로 넓혀 가고 있습니다.</span></p><p class="note"><span class="i18n" lang="en">It is not a product promotion site, a technical blog or a component catalog site.</span><span class="i18n" lang="ko">특정 제품 홍보 사이트, 기술 블로그, 부품 카탈로그 사이트가 아닙니다.</span></p></div></section>
 <section class="block" id="balance"><div class="wrap"><h2><span class="i18n" lang="en">Balance the Intelligence</span><span class="i18n" lang="ko">Balance the Intelligence</span></h2><p class="lead"><span class="i18n" lang="en">Physical AI is not completed by model performance alone. It requires balance among mechanics, electronics, sensors, computing, actuation, power, control, safety, cost and industrial requirements.</span><span class="i18n" lang="ko">Physical AI는 모델 성능만으로 완성되지 않습니다. 기계, 전기전자, 센서, 컴퓨팅, 구동, 전력, 제어, 안전, 비용, 산업 요구사항 사이의 균형이 필요합니다.</span></p></div></section>
 <section class="block" id="working-groups"><div class="wrap"><h2><span class="i18n" lang="en">Six Working Groups, one ecosystem</span><span class="i18n" lang="ko">여섯 Working Group, 하나의 생태계</span></h2><div class="grid"><div class="card"><p class="id">WG01</p><h3>Foundation</h3><p><span class="i18n" lang="en">Philosophy &amp; Governance</span><span class="i18n" lang="ko">철학과 거버넌스</span></p><a class="more" href="https://statera-foundation.github.io/#wg01"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div><div class="card"><p class="id">WG02</p><h3>Library</h3><p><span class="i18n" lang="en">Engineering Knowledge &amp; Publications</span><span class="i18n" lang="ko">공학 지식과 출판</span></p><a class="more" href="https://statera-library.github.io/"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div><div class="card"><p class="id">WG03</p><h3>Workshop</h3><p><span class="i18n" lang="en">Engineering Implementation &amp; Validation</span><span class="i18n" lang="ko">공학 구현과 검증</span></p><a class="more" href="https://statera-workshop.github.io/"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div><div class="card"><p class="id">WG04</p><h3>Guild</h3><p><span class="i18n" lang="en">Engineering Design &amp; Expert Collaboration</span><span class="i18n" lang="ko">공학 설계와 전문가 협업</span></p><a class="more" href="https://statera-guild.github.io/"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div><div class="card"><p class="id">WG05</p><h3>Research</h3><p><span class="i18n" lang="en">Advanced Research &amp; Technology Innovation</span><span class="i18n" lang="ko">첨단 연구와 기술 혁신</span></p><a class="more" href="https://statera-research.github.io/"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div><div class="card"><p class="id">WG06</p><h3>Standards</h3><p><span class="i18n" lang="en">Engineering Specifications &amp; Interoperability</span><span class="i18n" lang="ko">공학 규격과 상호운용성</span></p><a class="more" href="https://statera-standards.github.io/"><span class="i18n" lang="en">Explore →</span><span class="i18n" lang="ko">살펴보기 →</span></a></div></div></div></section>
